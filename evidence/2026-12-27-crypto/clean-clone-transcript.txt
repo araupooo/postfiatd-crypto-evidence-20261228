@@ -1,0 +1,41 @@
+Clean-copy verification, 2026-12-27
+Pack: pack-crypto (key types and signing)
+Pinned upstream commit: 0085a1ff885d6a446369cf73a4430f75af22be55
+
+$ cp -a /tmp/night27/pack-crypto /tmp/night27/clone-crypto
+$ diff -r /tmp/night27/pack-crypto /tmp/night27/clone-crypto
+(no output; byte-identical, exit 0)
+
+$ cd /tmp/night27/clone-crypto
+$ python3 evidence/2026-12-27-crypto/harness/model.py /tmp/clone-crypto.json > /tmp/clone-crypto.log
+(exit 0)
+$ tail -n 2 /tmp/clone-crypto.log
+passed 58/58
+digest_sha256 f80270b12038250dbb85ad6ff9ad79d0b121ee4bbdc6ab9a3ff0280b7180c29f
+$ diff evidence/2026-12-27-crypto/logs/harness.json /tmp/clone-crypto.json
+(no output; byte-identical, exit 0)
+$ diff evidence/2026-12-27-crypto/logs/harness.log /tmp/clone-crypto.log
+(no output; byte-identical, exit 0)
+
+$ cd evidence/2026-12-27-crypto && sha256sum -c MANIFEST.sha256
+INDEX.md: OK
+REPORT.md: OK
+clean-clone-transcript.txt: OK
+harness/model.py: OK
+logs/harness.json: OK
+logs/harness.log: OK
+scripts/verify-upstream-pin.sh: OK
+(exit 0; 7 files OK)
+
+$ cp -a /tmp/night27/clone-crypto/evidence/2026-12-27-crypto /tmp/night27/tamper-crypto
+$ printf 'x' >> /tmp/night27/tamper-crypto/REPORT.md
+$ cd /tmp/night27/tamper-crypto && sha256sum -c MANIFEST.sha256
+INDEX.md: OK
+REPORT.md: FAILED
+clean-clone-transcript.txt: OK
+harness/model.py: OK
+logs/harness.json: OK
+logs/harness.log: OK
+scripts/verify-upstream-pin.sh: OK
+sha256sum: WARNING: 1 computed checksum did NOT match
+(exit 1; tamper detected as required)

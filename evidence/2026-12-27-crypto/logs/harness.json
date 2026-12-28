@@ -1,0 +1,240 @@
+{
+  "checks": [
+    {
+      "name": "keytype-secp-value-0",
+      "passed": true
+    },
+    {
+      "name": "keytype-ed-value-1",
+      "passed": true
+    },
+    {
+      "name": "keytype-unknown-none",
+      "passed": true
+    },
+    {
+      "name": "keytype-empty-none",
+      "passed": true
+    },
+    {
+      "name": "tostring-secp",
+      "passed": true
+    },
+    {
+      "name": "tostring-ed-and-invalid",
+      "passed": true
+    },
+    {
+      "name": "pktype-ed-prefix",
+      "passed": true
+    },
+    {
+      "name": "pktype-secp-02",
+      "passed": true
+    },
+    {
+      "name": "pktype-secp-03",
+      "passed": true
+    },
+    {
+      "name": "pktype-bad-prefix-04",
+      "passed": true
+    },
+    {
+      "name": "pktype-bad-prefix-00",
+      "passed": true
+    },
+    {
+      "name": "pktype-short-32",
+      "passed": true
+    },
+    {
+      "name": "pktype-long-34",
+      "passed": true
+    },
+    {
+      "name": "pktype-empty",
+      "passed": true
+    },
+    {
+      "name": "pubkey-size-33",
+      "passed": true
+    },
+    {
+      "name": "ed-pub-prefix-preserved",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-low-s-fully",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-high-s-canonical",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-half-s-fully",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-r-eq-order-reject",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-s-eq-order-reject",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-too-short",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-too-long",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-bad-header",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-bad-length-byte",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-trailing-bytes",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-negative-part",
+      "passed": true
+    },
+    {
+      "name": "ecdsa-padded-zero-part",
+      "passed": true
+    },
+    {
+      "name": "edcanon-small-s",
+      "passed": true
+    },
+    {
+      "name": "edcanon-zero-s",
+      "passed": true
+    },
+    {
+      "name": "edcanon-s-eq-order-reject",
+      "passed": true
+    },
+    {
+      "name": "edcanon-s-above-order-reject",
+      "passed": true
+    },
+    {
+      "name": "edcanon-short-63",
+      "passed": true
+    },
+    {
+      "name": "edcanon-long-65",
+      "passed": true
+    },
+    {
+      "name": "root-buf-layout",
+      "passed": true
+    },
+    {
+      "name": "root-seq-changes-candidate",
+      "passed": true
+    },
+    {
+      "name": "root-first-valid-seq0",
+      "passed": true
+    },
+    {
+      "name": "root-retry-counter",
+      "passed": true
+    },
+    {
+      "name": "root-128-exhausted-throws",
+      "passed": true
+    },
+    {
+      "name": "tweak-buf-layout",
+      "passed": true
+    },
+    {
+      "name": "ed-secret-sha512half-seed",
+      "passed": true
+    },
+    {
+      "name": "secp-secret-is-root",
+      "passed": true
+    },
+    {
+      "name": "generate-secret-unknown-type",
+      "passed": true
+    },
+    {
+      "name": "keypair-secp-ordinal0-differs-root",
+      "passed": true
+    },
+    {
+      "name": "keypair-ed-direct",
+      "passed": true
+    },
+    {
+      "name": "keypair-deterministic",
+      "passed": true
+    },
+    {
+      "name": "sign-secp-hashes-sha512half",
+      "passed": true
+    },
+    {
+      "name": "sign-ed-raw-message-stripped-pub",
+      "passed": true
+    },
+    {
+      "name": "sign-invalid-type-error",
+      "passed": true
+    },
+    {
+      "name": "signdigest-secp-ok",
+      "passed": true
+    },
+    {
+      "name": "signdigest-ed-rejected",
+      "passed": true
+    },
+    {
+      "name": "verify-secp-low-s-direct",
+      "passed": true
+    },
+    {
+      "name": "verify-secp-high-s-normalize",
+      "passed": true
+    },
+    {
+      "name": "verify-secp-mustfully-rejects-high-s",
+      "passed": true
+    },
+    {
+      "name": "verify-secp-noncanonical-reject",
+      "passed": true
+    },
+    {
+      "name": "verify-ed-strips-prefix",
+      "passed": true
+    },
+    {
+      "name": "verify-ed-noncanonical-gate",
+      "passed": true
+    },
+    {
+      "name": "verify-unknown-type-false",
+      "passed": true
+    }
+  ],
+  "digest_sha256": "f80270b12038250dbb85ad6ff9ad79d0b121ee4bbdc6ab9a3ff0280b7180c29f",
+  "model": "synthetic; does not execute postfiatd",
+  "passed": 58,
+  "total": 58
+}
